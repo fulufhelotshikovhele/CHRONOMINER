@@ -1,0 +1,29 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>📊 Dashboard</h2>
+<p>Welcome, <strong>{{ user.Username }}</strong>! You are logged in as a <strong>{{ user.Role }}</strong>.</p>
+
+<div style="display:grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap:15px; margin-top:20px;">
+    <div style="border:1px solid #ccc; padding:15px; border-radius:6px;">
+        <h3>Minerals</h3>
+        <p>View critical mineral profiles.</p>
+        <a href="{{ url_for('minerals') }}">Go →</a>
+    </div>
+    <div style="border:1px solid #ccc; padding:15px; border-radius:6px;">
+        <h3>Countries</h3>
+        <p>Explore African mining nations.</p>
+        <a href="{{ url_for('countries') }}">Go →</a>
+    </div>
+    <div style="border:1px solid #ccc; padding:15px; border-radius:6px;">
+        <h3>Production Trends</h3>
+        <p>Interactive production charts.</p>
+        <a href="{{ url_for('production') }}">Go →</a>
+    </div>
+    <div style="border:1px solid #ccc; padding:15px; border-radius:6px;">
+        <h3>Mineral Map</h3>
+        <p>Interactive mining site map.</p>
+        <a href="{{ url_for('map_view') }}">Go →</a>
+    </div>
+</div>
+{% endblock %}

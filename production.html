@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>📈 Mineral Production Over Time</h2>
+
+<form method="GET">
+    <label for="mineral">Select Mineral:</label>
+    <select name="mineral" id="mineral" onchange="this.form.submit()">
+        {% for m in minerals %}
+        <option value="{{ m }}" {% if m == selected %}selected{% endif %}>{{ m }}</option>
+        {% endfor %}
+    </select>
+</form>
+
+<div style="margin-top:20px;">
+    {{ chart|safe }}
+</div>
+{% endblock %}

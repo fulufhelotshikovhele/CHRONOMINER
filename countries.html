@@ -1,0 +1,25 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>🌍 African Mining Countries</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Country</th>
+            <th>GDP (Billion USD)</th>
+            <th>Mining Revenue (Billion USD)</th>
+            <th>Key Projects</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for c in countries %}
+        <tr>
+            <td><strong>{{ c.CountryName }}</strong></td>
+            <td>{{ c.GDP_BillionUSD }}</td>
+            <td>{{ c.MiningRevenue_BillionUSD }}</td>
+            <td>{{ c.KeyProjects }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}

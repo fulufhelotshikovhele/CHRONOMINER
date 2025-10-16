@@ -1,0 +1,23 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>💎 Critical Minerals</h2>
+<table>
+    <thead>
+        <tr>
+            <th>Mineral</th>
+            <th>Description</th>
+            <th>Price (USD/tonne)</th>
+        </tr>
+    </thead>
+    <tbody>
+        {% for m in minerals %}
+        <tr>
+            <td><strong>{{ m.MineralName }}</strong></td>
+            <td>{{ m.Description }}</td>
+            <td>${{ "{:,}".format(m.MarketPriceUSD_per_tonne) }}</td>
+        </tr>
+        {% endfor %}
+    </tbody>
+</table>
+{% endblock %}
