@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <meta http-equiv="content-type" content="text/html; charset=UTF-8" />
+    <script src="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.js"></script>
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.js"></script>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/leaflet@1.9.3/dist/leaflet.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/css/bootstrap.min.css"/>
+    <link rel="stylesheet" href="https://netdna.bootstrapcdn.com/bootstrap/3.0.0/css/bootstrap-glyphicons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.2.0/css/all.min.css"/>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Leaflet.awesome-markers/2.0.2/leaflet.awesome-markers.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/python-visualization/folium/folium/templates/leaflet.awesome.rotate.min.css"/>
+    
+            <meta name="viewport" content="width=device-width,
+                initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+            <style>
+                #map_11cfc8022c93636b751ed88063a98a8e {
+                    position: relative;
+                    width: 100.0%;
+                    height: 100.0%;
+                    left: 0.0%;
+                    top: 0.0%;
+                }
+                .leaflet-container { font-size: 1rem; }
+            </style>
+
+            <style>html, body {
+                width: 100%;
+                height: 100%;
+                margin: 0;
+                padding: 0;
+            }
+            </style>
+
+            <style>#map {
+                position:absolute;
+                top:0;
+                bottom:0;
+                right:0;
+                left:0;
+                }
+            </style>
+
+            <script>
+                L_NO_TOUCH = false;
+                L_DISABLE_3D = false;
+            </script>
+
+        
+</head>
+<body>
+    
+    
+            <div class="folium-map" id="map_11cfc8022c93636b751ed88063a98a8e" ></div>
+        
+</body>
+<script>
+    
+    
+            var map_11cfc8022c93636b751ed88063a98a8e = L.map(
+                "map_11cfc8022c93636b751ed88063a98a8e",
+                {
+                    center: [-8.0, 25.0],
+                    crs: L.CRS.EPSG3857,
+                    ...{
+  "zoom": 3,
+  "zoomControl": true,
+  "preferCanvas": false,
+}
+
+                }
+            );
+            L.control.scale().addTo(map_11cfc8022c93636b751ed88063a98a8e);
+
+            
+
+        
+    
+            var tile_layer_85734d76f929011088d3960a5e78ad6f = L.tileLayer(
+                "https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "Esri",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_85734d76f929011088d3960a5e78ad6f.addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var tile_layer_028878a514aa8c17779779f434f11f5a = L.tileLayer(
+                "https://{s}.tile.opentopomap.org/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "OpenTopoMap",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_028878a514aa8c17779779f434f11f5a.addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var tile_layer_a90d95d003171917191467a39d85e6a4 = L.tileLayer(
+                "https://cartodb-basemaps-{s}.global.ssl.fastly.net/light_all/{z}/{x}/{y}.png",
+                {
+  "minZoom": 0,
+  "maxZoom": 18,
+  "maxNativeZoom": 18,
+  "noWrap": false,
+  "attribution": "CartoDB",
+  "subdomains": "abc",
+  "detectRetina": false,
+  "tms": false,
+  "opacity": 1,
+}
+
+            );
+        
+    
+            tile_layer_a90d95d003171917191467a39d85e6a4.addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var marker_10793471d6a6510df224f1f8594fd036 = L.marker(
+                [-10.7167, 25.4667],
+                {
+}
+            ).addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var icon_0c3c3e4f0ad24297ed1f99cd77531acd = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2922fb24918c56b7cbae5d3688d76d0d = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_f8bea73003cd0d63304202c987e005bb = $(`<div id="html_f8bea73003cd0d63304202c987e005bb" style="width: 100.0%; height: 100.0%;">                     <div style="font-family: Segoe UI; min-width:220px; line-height:1.4">                         <b>⛏️ Kolwezi Mine</b><br>                         <b>Mineral:</b> Cobalt<br>                         <b>Country:</b> DRC (Congo)<br>                         <b>Location:</b> -10.7167, 25.4667                     </div>                     </div>`)[0];
+                popup_2922fb24918c56b7cbae5d3688d76d0d.setContent(html_f8bea73003cd0d63304202c987e005bb);
+            
+        
+
+        marker_10793471d6a6510df224f1f8594fd036.bindPopup(popup_2922fb24918c56b7cbae5d3688d76d0d)
+        ;
+
+        
+    
+    
+            marker_10793471d6a6510df224f1f8594fd036.bindTooltip(
+                `<div>
+                     Kolwezi Mine (Cobalt)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_10793471d6a6510df224f1f8594fd036.setIcon(icon_0c3c3e4f0ad24297ed1f99cd77531acd);
+            
+    
+            var marker_0c2eae6e5a53847654f68795ea5ee426 = L.marker(
+                [-33.8667, 116.0667],
+                {
+}
+            ).addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var icon_0f7c25d4a24ee4abc2ddf1665c0b31c6 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_f4d91aa2a8e6b0fa3ada2dfaf1b822fa = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_d76ad20fa44c0cc6501469de13537e18 = $(`<div id="html_d76ad20fa44c0cc6501469de13537e18" style="width: 100.0%; height: 100.0%;">                     <div style="font-family: Segoe UI; min-width:220px; line-height:1.4">                         <b>⛏️ Greenbushes Lithium</b><br>                         <b>Mineral:</b> Lithium<br>                         <b>Country:</b> Namibia<br>                         <b>Location:</b> -33.8667, 116.0667                     </div>                     </div>`)[0];
+                popup_f4d91aa2a8e6b0fa3ada2dfaf1b822fa.setContent(html_d76ad20fa44c0cc6501469de13537e18);
+            
+        
+
+        marker_0c2eae6e5a53847654f68795ea5ee426.bindPopup(popup_f4d91aa2a8e6b0fa3ada2dfaf1b822fa)
+        ;
+
+        
+    
+    
+            marker_0c2eae6e5a53847654f68795ea5ee426.bindTooltip(
+                `<div>
+                     Greenbushes Lithium (Lithium)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_0c2eae6e5a53847654f68795ea5ee426.setIcon(icon_0f7c25d4a24ee4abc2ddf1665c0b31c6);
+            
+    
+            var marker_7c70ac0acf6b342e9ea1b996c94561b5 = L.marker(
+                [-13.3333, 38.7667],
+                {
+}
+            ).addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var icon_6ccd61a714940afc7bd8545ce67a3c46 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_2dee8725bbda1a0c876e28129a47be52 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_9b967f16ab66b2f05079a00d513b110e = $(`<div id="html_9b967f16ab66b2f05079a00d513b110e" style="width: 100.0%; height: 100.0%;">                     <div style="font-family: Segoe UI; min-width:220px; line-height:1.4">                         <b>⛏️ Balama Graphite</b><br>                         <b>Mineral:</b> Graphite<br>                         <b>Country:</b> Mozambique<br>                         <b>Location:</b> -13.3333, 38.7667                     </div>                     </div>`)[0];
+                popup_2dee8725bbda1a0c876e28129a47be52.setContent(html_9b967f16ab66b2f05079a00d513b110e);
+            
+        
+
+        marker_7c70ac0acf6b342e9ea1b996c94561b5.bindPopup(popup_2dee8725bbda1a0c876e28129a47be52)
+        ;
+
+        
+    
+    
+            marker_7c70ac0acf6b342e9ea1b996c94561b5.bindTooltip(
+                `<div>
+                     Balama Graphite (Graphite)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_7c70ac0acf6b342e9ea1b996c94561b5.setIcon(icon_6ccd61a714940afc7bd8545ce67a3c46);
+            
+    
+            var marker_89961550f0643e01b1647788cce63f06 = L.marker(
+                [-27.201944, 22.97028],
+                {
+}
+            ).addTo(map_11cfc8022c93636b751ed88063a98a8e);
+        
+    
+            var icon_e7263646b009af478d767fa94d3d3ae9 = L.AwesomeMarkers.icon(
+                {
+  "markerColor": "red",
+  "iconColor": "white",
+  "icon": "industry",
+  "prefix": "fa",
+  "extraClasses": "fa-rotate-0",
+}
+            );
+        
+    
+        var popup_4b36754068b4cf265389b1d41cbc0ee6 = L.popup({
+  "maxWidth": 300,
+});
+
+        
+            
+                var html_b06187c097f3c8828c5ae4bc233c7440 = $(`<div id="html_b06187c097f3c8828c5ae4bc233c7440" style="width: 100.0%; height: 100.0%;">                     <div style="font-family: Segoe UI; min-width:220px; line-height:1.4">                         <b>⛏️ Kalahari Manganese</b><br>                         <b>Mineral:</b> Manganese<br>                         <b>Country:</b> South Africa<br>                         <b>Location:</b> -27.2019, 22.9703                     </div>                     </div>`)[0];
+                popup_4b36754068b4cf265389b1d41cbc0ee6.setContent(html_b06187c097f3c8828c5ae4bc233c7440);
+            
+        
+
+        marker_89961550f0643e01b1647788cce63f06.bindPopup(popup_4b36754068b4cf265389b1d41cbc0ee6)
+        ;
+
+        
+    
+    
+            marker_89961550f0643e01b1647788cce63f06.bindTooltip(
+                `<div>
+                     Kalahari Manganese (Manganese)
+                 </div>`,
+                {
+  "sticky": true,
+}
+            );
+        
+    
+                marker_89961550f0643e01b1647788cce63f06.setIcon(icon_e7263646b009af478d767fa94d3d3ae9);
+            
+    
+            var layer_control_5a114fd4a0a1f6989400a9181d921f29_layers = {
+                base_layers : {
+                    "\ud83d\udef0\ufe0f Satellite (High-Res)" : tile_layer_85734d76f929011088d3960a5e78ad6f,
+                    "\u26f0\ufe0f Topographic" : tile_layer_028878a514aa8c17779779f434f11f5a,
+                    "\ud83c\udfd9\ufe0f Light (Modern)" : tile_layer_a90d95d003171917191467a39d85e6a4,
+                },
+                overlays :  {
+                },
+            };
+            let layer_control_5a114fd4a0a1f6989400a9181d921f29 = L.control.layers(
+                layer_control_5a114fd4a0a1f6989400a9181d921f29_layers.base_layers,
+                layer_control_5a114fd4a0a1f6989400a9181d921f29_layers.overlays,
+                {
+  "position": "topright",
+  "collapsed": true,
+  "autoZIndex": true,
+}
+            ).addTo(map_11cfc8022c93636b751ed88063a98a8e);
+
+        
+</script>
+</html>
